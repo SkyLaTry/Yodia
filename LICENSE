@@ -1,0 +1,80 @@
+YODIA Proprietary Software License Agreement
+Version 1.1 — Effective 2026
+
+Copyright (c) 2026 YODIA. All rights reserved.
+
+IMPORTANT — READ CAREFULLY. This license governs the YODIA desktop application
+("Software"), including any source code published in the associated repository.
+By downloading, installing, accessing, or using the Software, you agree to
+these terms.
+
+This Software is SOURCE-AVAILABLE under proprietary terms. It is NOT licensed
+under Apache License 2.0, MIT, BSD, GPL, or any OSI-approved open-source license.
+Publication of source code does not grant open-source rights.
+
+1. GRANT OF LICENSE (END USERS)
+   You may install and use official binary releases of the Software obtained
+   from YODIA or its authorized distribution channels solely for personal,
+   non-commercial purposes.
+
+2. SOURCE CODE — VIEW AND STUDY
+   Source code may be published for transparency and community contribution under
+   YODIA's direction. You may read and study the source code. You may fork the
+   repository solely to prepare contributions for submission to YODIA.
+
+3. CONTRIBUTIONS
+   By submitting a contribution (including pull requests, patches, or other
+   submissions), you agree that:
+   (a) You have the right to submit the contribution;
+   (b) You assign to YODIA all right, title, and interest in the contribution,
+       or, where assignment is not permitted, you grant YODIA a perpetual,
+       worldwide, royalty-free, irrevocable license to use, modify, sublicense,
+       and commercialize the contribution as part of the Software under any
+       terms YODIA chooses (including proprietary commercial licenses);
+   (c) YODIA may require a separate Contributor License Agreement (CLA) before
+       accepting your contribution.
+   Contributions do not change this license unless YODIA agrees otherwise in
+   writing.
+
+4. RESTRICTIONS — YOU MAY NOT
+   (a) Sell, rent, lease, sublicense, or otherwise commercialize the Software,
+       any derivative work, or any unofficial build;
+   (b) Use the Software or source code to provide a competing product or
+       paid service;
+   (c) Redistribute the Software or substantial portions of the source under
+       an open-source or other license that would allow third parties to
+       commercialize it without YODIA's written permission;
+   (d) Remove or alter copyright, trademark, or license notices;
+   (e) Redistribute binary installers except as explicitly authorized by YODIA;
+   (f) Use YODIA names, logos, or branding without prior written permission.
+
+5. COMMERCIAL LICENSING
+   Commercial use, redistribution, OEM/white-label, SaaS, or revenue-generating
+   use of the Software requires a separate written commercial license from YODIA.
+   Such agreements may include fees, revenue share, usage limits, or other terms.
+
+6. THIRD-PARTY COMPONENTS
+   The Software includes open-source components subject to their own licenses.
+   See THIRD_PARTY_NOTICES.md where applicable. Those components remain
+   governed by their respective licenses.
+
+7. UPDATES
+   Auto-update features may deliver new versions subject to this license or
+   updated terms presented at install time.
+
+8. DISCLAIMER
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NON-INFRINGEMENT. YODIA IS NOT LIABLE FOR ANY DAMAGES ARISING FROM USE OF
+   THE SOFTWARE.
+
+9. TERMINATION
+   This license terminates automatically if you breach any term. Upon
+   termination you must cease all use and destroy copies in your possession.
+
+10. CONTACT
+    For commercial licensing, redistribution, trademark, or CLA inquiries,
+    contact the repository owner before any use not covered by this agreement.
+
+Official releases: GitHub Releases attached to the public source repository
+(configured via VITE_UPDATE_REPO at build time).
