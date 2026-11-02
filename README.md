@@ -67,7 +67,11 @@ The active harness owns the **tool loop**, slash commands, MCP, and native agent
 | **Windows** | MSI / EXE | Ship-ready (unsigned OK for early public builds) |
 | **macOS** | `.app` / DMG | Experimental — `docs/MACOS.md` with full source |
 
-**[→ Latest release](../../releases/latest)** — installer assets will appear here when the first public build ships (not stored as git blobs).
+**[→ Latest release](../../releases/latest)**
+
+**Updates:** in-app checks use GitHub Releases (`latest.json` + signed installers).
+Until the first signed Release ships, “Check for updates” may show nothing — that
+is expected. — installer assets will appear here when the first public build ships (not stored as git blobs).
 
 After install: launch → finish onboarding → pick a harness → start a conversation.
 
