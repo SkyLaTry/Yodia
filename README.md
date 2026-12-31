@@ -272,6 +272,6 @@ One seat. Every AI agent. Local-first.
 
 [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [License](LICENSE) · [Notices](THIRD_PARTY_NOTICES.md)
 
-Copyright © 2026 YODIA. All rights reserved.
+© 2026 YODIA — trademark reserved. Desktop: AGPL-3.0-or-later · engines: Apache-2.0.
 
 </div>
