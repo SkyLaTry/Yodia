@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  landing:
+    name: Landing files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Required consumer landing files
+        run: |
+          set -euo pipefail
+          test -f README.md
+          test -f LICENSE
+          test -f PRIVACY.md
+          test -f SECURITY.md
+          test -s README.md
+          test -s LICENSE
+          test -f docs/media/yodia-mark.png
+          test -s docs/media/yodia-mark.png
+          # Product face: download / releases first
+          grep -q 'releases/latest' README.md
+          grep -q 'yodia.ai' README.md
+          # Must not advertise private/dev-only remotes or contributor HQ
+          if grep -Eiq 'yodia-dev|yodia-avatar-unity|Owner[ -]?Kit|Looking for experienced contributors' README.md SECURITY.md PRIVACY.md THIRD_PARTY_NOTICES.md docs/LICENSE-ARCHITECTURE.md TRADEMARK.md; then
+            echo "FAIL: consumer landing must not mention yodia-dev, Unity sidecar, Owner Kit, or contributor recruitment." >&2
+            exit 1
+          fi
+          echo "Landing repo OK (consumer product face + Releases)."
