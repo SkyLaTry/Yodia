@@ -2,7 +2,7 @@
 
 This repo is Yodia's consumer-facing face: the product README, the release
 assets, and the updater-channel JSON. The desktop app's source lives in
-[yodia-dev](https://github.com/SkyLaTry/yodia-dev); the engines are
+`yodia-dev` (private for now); the engines are
 [evo-agent](https://github.com/SkyLaTry/evo-agent) and
 [yodia-smart-router](https://github.com/SkyLaTry/yodia-smart-router).
 
