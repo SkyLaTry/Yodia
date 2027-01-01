@@ -28,7 +28,7 @@ Public product contract: **AGPL desktop + Apache engines** for **Yodia / YSR / e
 ## Why this split
 
 - **Engines (Apache):** integrators may embed EVO / YSR in other products (retain NOTICE, mark modifications).
-- **Desktop (AGPL):** the companion app + control plane stay open; a networked service built on modified Yodia must offer corresponding source under AGPL.
+- **Desktop (AGPL):** the companion app + control plane stay open; a networked service built on modified Yodia must offer corresponding source under AGPL. The desktop source tree is maintained privately — the complete corresponding source for any released version is provided on written request (see the README's Source code section), which is the written-offer mechanism under AGPL § 6–§ 7.
 - **Do not** call the desktop “proprietary source-available.” Do **not** call engines AGPL.
 - **Trademarks:** Yodia / EVO-AGENT / YSR names and logos are not granted by these licenses — see [TRADEMARK.md](../TRADEMARK.md). Forks need their own branding.
 
