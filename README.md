@@ -160,7 +160,7 @@ Site account is for billing / sync — not required to start locally.
 | **Agentic** | Real work | Active engine under Manual / Auto / **YOLO** |
 | **GitHub** (sticky) | Repo hub while connected | Purple confirms; Autopilot when enabled (Pro) |
 | **Video Editor** (sticky) | Remotion timeline | Blue confirm before Remotion writes — **not** a phone call |
-| **3D** (sticky) | Local CAD workspace (Plus+) | Teal confirm; white-label CAD — not a Fusion clone |
+| **3D** (sticky) | Local CAD workspace (Plus+) | Teal confirm; white-label CAD — not a commercial CAD clone |
 
 ### Voice & calls
 
