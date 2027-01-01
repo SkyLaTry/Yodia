@@ -42,8 +42,8 @@ text: [notices/Apache-2.0.txt](notices/Apache-2.0.txt).
 
 ## Optional peer engines (Apache / MIT — not AGPL desktop)
 
-Yodia may offer additional peer agent engines. Yodia does **not** ship
-FerroxLabs Wayland Desktop (AGPL) or Murage (AGPL).
+Yodia may offer additional peer agent engines. Yodia does **not** ship, bundle,
+or vendor any third-party AGPL desktop code.
 
 - **WCore** — **Apache-2.0**
 - **Fuigo** — **Apache-2.0**
