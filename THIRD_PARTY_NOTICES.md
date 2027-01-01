@@ -33,7 +33,8 @@ text: [notices/Apache-2.0.txt](notices/Apache-2.0.txt).
 
 - **EVO-AGENT** ([SkyLaTry/evo-agent](https://github.com/SkyLaTry/evo-agent)) —
   **Apache-2.0** packaging; upstream lineage remains **MIT**
-  (see that product’s NOTICE and [notices/MIT-Prime-Agent.txt](notices/MIT-Prime-Agent.txt)).
+  (OpenCode fork base — see that product's NOTICE.md and
+  [notices/MIT-OpenCode.txt](notices/MIT-OpenCode.txt)).
   Not AGPL; not the desktop.
 - **Yodia Smart Router (YSR)**
   ([SkyLaTry/yodia-smart-router](https://github.com/SkyLaTry/yodia-smart-router)) —
