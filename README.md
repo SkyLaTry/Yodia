@@ -47,15 +47,15 @@ The active agent engine runs the tool loop. **Default engine: EVO-AGENT.**
 ## Download
 
 **Prefer official installers** from this repository’s [Releases](https://github.com/SkyLaTry/Yodia/releases).  
-Current channel: **[`v0.1.8`](https://github.com/SkyLaTry/Yodia/releases/tag/v0.1.8)** · [all releases](https://github.com/SkyLaTry/Yodia/releases)
+Current channel: **[`v0.1.9`](https://github.com/SkyLaTry/Yodia/releases/tag/v0.1.9)** · [all releases](https://github.com/SkyLaTry/Yodia/releases)
 
 ### Pick your platform
 
 | Platform | Recommended | Also available |
 |----------|-------------|----------------|
-| **Linux (most users)** | [AppImage · ubuntu22](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.8_amd64-ubuntu22.AppImage) · [`.deb` · ubuntu22](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.8_amd64-ubuntu22.deb) | [`.rpm` · ubuntu22](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA-0.1.8-1.x86_64-ubuntu22.rpm) |
-| **Linux (newer hosts)** | [AppImage · rolling](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.8_amd64.AppImage) | [`.deb`](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.8_amd64.deb) · [`.rpm`](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA-0.1.8-1.x86_64.rpm) |
-| **Windows** | [NSIS setup](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.8_x64-setup.exe) | [MSI](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.8_x64_en-US.msi) |
+| **Linux (most users)** | [AppImage · ubuntu22](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.9_amd64-ubuntu22.AppImage) · [`.deb` · ubuntu22](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.9_amd64-ubuntu22.deb) | [`.rpm` · ubuntu22](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA-0.1.9-1.x86_64-ubuntu22.rpm) |
+| **Linux (newer hosts)** | [AppImage · rolling](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.9_amd64.AppImage) | [`.deb`](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.9_amd64.deb) · [`.rpm`](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA-0.1.9-1.x86_64.rpm) |
+| **Windows** | **Coming soon** — installer rebuild in progress | *(stale v0.1.8 binaries removed 2027-01-01; nothing to download yet)* | — | — |
 | **macOS** | Experimental — see Releases when published | — |
 
 Each installer ships with a matching **`.sig`** for the in-app updater.
@@ -67,7 +67,7 @@ Each installer ships with a matching **`.sig`** for the in-app updater.
 | **ubuntu22** (safe default) | `*-ubuntu22.*` | Ubuntu 22.04+, Debian, and most “older glibc” hosts — **start here** |
 | **rolling** | no `-ubuntu22` suffix | Newer rolling distros / hosts whose glibc meets `linux-update-lanes.json` |
 
-In-app Update reads this repo’s Releases: default **`latest.json`** (Linux **compat/ubuntu22** + Windows), plus `latest-rolling.json` and `linux-update-lanes.json` so lane-aware builds pick a binary your glibc can run. It installs the **same package type** you used (AppImage / deb / rpm / NSIS / MSI).
+In-app Update reads this repo’s Releases: default **`latest.json`** (Linux **compat/ubuntu22** lane; the Windows entry returns with the Windows follow-up), plus `latest-rolling.json` and `linux-update-lanes.json` so lane-aware builds pick a binary your glibc can run. It installs the **same package type** you used (AppImage / deb / rpm / NSIS / MSI).
 
 ### After install
 
@@ -256,11 +256,17 @@ Privacy: [PRIVACY.md](PRIVACY.md). Security: [SECURITY.md](SECURITY.md).
 
 | Track | Status |
 |-------|--------|
-| Linux installers | **Shipped** — AppImage / deb / rpm + `.sig`, ubuntu22 + rolling (`v0.1.8`) |
-| Windows installers | **Shipped** — NSIS / MSI + `.sig` (`v0.1.8`) |
+| Linux installers | **Shipped** — AppImage / deb / rpm + `.sig`, ubuntu22 + rolling (`v0.1.9`) |
+| Windows installers | **Coming soon** — stale `v0.1.8` binaries removed 2027-01-01; fresh rebuild pending |
 | macOS | --- |
 | In-app updater | Wired to this repo’s Releases (`latest.json` + Linux lanes) |
 | Website | [yodia.ai](https://yodia.ai) |
+
+## Source code (AGPL-3.0)
+
+YODIA Desktop is free software, licensed **AGPL-3.0-or-later**. The complete corresponding source code for any released version is available on written request: email **support@yodia.org** with the subject `AGPL source request` and the version you need. This notice, together with the license text, serves as the written offer required by AGPL-3.0 §6–§7 and remains valid for three years from the date a binary was made available.
+
+Engine components are Apache-2.0: [EVO-AGENT](https://github.com/SkyLaTry/evo-agent) · [Yodia Smart Router](https://github.com/SkyLaTry/yodia-smart-router).
 
 ---
 
