@@ -15,7 +15,7 @@ Report issues against the **latest** official installer when possible.
 
 Preferred options:
 
-1. **GitHub Security Advisories** — open a private advisory on **`SkyLaTry/Yodia`** (Security → Advisories → New draft advisory), or
+1. **GitHub private vulnerability reporting** — the **"Report a vulnerability"** button on **`SkyLaTry/Yodia`** (Security tab), or
 2. Email **[support@yodia.org](mailto:support@yodia.org)** with “Security” in the subject
 
 Include:
