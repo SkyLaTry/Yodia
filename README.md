@@ -47,14 +47,14 @@ The active agent engine runs the tool loop. **Default engine: EVO-AGENT.**
 ## Download
 
 **Prefer official installers** from this repository’s [Releases](https://github.com/SkyLaTry/Yodia/releases).  
-Current channel: **[`v0.1.9`](https://github.com/SkyLaTry/Yodia/releases/tag/v0.1.9)** · [all releases](https://github.com/SkyLaTry/Yodia/releases)
+Current channel: **[`v0.1.10`](https://github.com/SkyLaTry/Yodia/releases/tag/v0.1.10)** · [all releases](https://github.com/SkyLaTry/Yodia/releases)
 
 ### Pick your platform
 
 | Platform | Recommended | Also available |
 |----------|-------------|----------------|
-| **Linux (most users)** | [AppImage · ubuntu22](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.9_amd64-ubuntu22.AppImage) · [`.deb` · ubuntu22](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.9_amd64-ubuntu22.deb) | [`.rpm` · ubuntu22](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA-0.1.9-1.x86_64-ubuntu22.rpm) |
-| **Linux (newer hosts)** | [AppImage · rolling](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.9_amd64.AppImage) | [`.deb`](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.9_amd64.deb) · [`.rpm`](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA-0.1.9-1.x86_64.rpm) |
+| **Linux (most users)** | [AppImage · ubuntu22](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.10_amd64-ubuntu22.AppImage) · [`.deb` · ubuntu22](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.10_amd64-ubuntu22.deb) | [`.rpm` · ubuntu22](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA-0.1.10-1.x86_64-ubuntu22.rpm) |
+| **Linux (newer hosts)** | [AppImage · rolling](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.10_amd64.AppImage) | [`.deb`](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA_0.1.10_amd64.deb) · [`.rpm`](https://github.com/SkyLaTry/Yodia/releases/latest/download/YODIA-0.1.10-1.x86_64.rpm) |
 | **Windows** | **Coming soon** — installer rebuild in progress | *(stale v0.1.8 binaries removed 2027-01-01; nothing to download yet)* | — | — |
 | **macOS** | Experimental — see Releases when published | — |
 
@@ -256,7 +256,7 @@ Privacy: [PRIVACY.md](PRIVACY.md). Security: [SECURITY.md](SECURITY.md).
 
 | Track | Status |
 |-------|--------|
-| Linux installers | **Shipped** — AppImage / deb / rpm + `.sig`, ubuntu22 + rolling (`v0.1.9`) |
+| Linux installers | **Shipped** — AppImage / deb / rpm + `.sig`, ubuntu22 + rolling (`v0.1.10`) |
 | Windows installers | **Coming soon** — stale `v0.1.8` binaries removed 2027-01-01; fresh rebuild pending |
 | macOS | --- |
 | In-app updater | Wired to this repo’s Releases (`latest.json` + Linux lanes) |
